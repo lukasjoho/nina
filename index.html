@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Services - Hochzeiten, Beerdigungen & Events</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="laser-container" id="laserContainer"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">DJ Services</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#booking">Buchung</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">DJ für jeden Anlass</h1>
+                <p class="hero-subtitle">Hochzeiten • Beerdigungen • Baumarkteröffnungen</p>
+                <a href="#booking" class="cta-button">Jetzt buchen</a>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Meine Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💒</div>
+                        <h3>Hochzeiten</h3>
+                        <p>Unvergessliche Musik für Ihren besonderen Tag. Von der Trauung bis zur Party - ich sorge für die perfekte Stimmung.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🕊️</div>
+                        <h3>Beerdigungen</h3>
+                        <p>Würdevoll und respektvoll. Ich begleite die Trauerfeier mit passender Musik und schaffe eine angemessene Atmosphäre.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🔨</div>
+                        <h3>Baumarkteröffnungen</h3>
+                        <p>Energiegeladene Musik für Ihre Eröffnungsfeier. Ich bringe die richtige Stimmung für ein erfolgreiches Event.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Über mich</h2>
+                <div class="about-content">
+                    <p>Mit jahrelanger Erfahrung im DJ-Bereich biete ich professionelle Musikbegleitung für die unterschiedlichsten Anlässe. Ob fröhliche Hochzeitsfeiern, würdevoll Beerdigungen oder energiegeladene Eröffnungsfeiern - ich passe mein Repertoire und meine Performance an jeden Anlass an.</p>
+                    <p>Meine Ausstattung umfasst modernste Technik, hochwertige Soundsysteme und natürlich eine beeindruckende Lasershow, die jeden Event zu einem unvergesslichen Erlebnis macht.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking">
+            <div class="container">
+                <h2 class="section-title">Buchungsanfrage</h2>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-Mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="eventType">Event-Typ *</label>
+                        <select id="eventType" name="eventType" required>
+                            <option value="">Bitte wählen</option>
+                            <option value="hochzeit">Hochzeit</option>
+                            <option value="beerdigung">Beerdigung</option>
+                            <option value="baumarkt">Baumarkteröffnung</option>
+                            <option value="anderes">Anderes Event</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Datum *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Ort *</label>
+                        <input type="text" id="location" name="location" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Geschätzte Anzahl Gäste</label>
+                        <input type="number" id="guests" name="guests" min="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Weitere Informationen</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Anfrage senden</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 DJ Services. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
